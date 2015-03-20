@@ -5,7 +5,7 @@ The modules will be selected based on interest of the participant in this projec
 - Objectives
 - Prerequisites 
 
-==  Module 1 - Spatial Data infrastructure 
+==  Module 1 - Spatial Data Infrastructure 
 A first module might be focussed on the skills that an SDI software architect or developer needs to have.
 
 Title: Spatial Data infrastructure 

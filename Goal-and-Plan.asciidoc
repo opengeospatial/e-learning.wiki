@@ -15,4 +15,11 @@ The content is created in http://asciidoctor.org/docs/asciidoc-syntax-quick-refe
 The content can be exported and publish in different formats, like HTML and PDF, that can be imported in tools lil noodle.
 
 = Where will the content be published
-The contact should be able to easily be published in different platforms: blackboard, noodle as well as platforms like https://www.edx.org[EdX] and https://www.coursera.org[Coursera].
+The contact should be able to easily be published in different platforms: 
+
+- Software training material distribution. For example http://live.osgeo.org/en/standards/standards.html[OSGeolive]
+- blackboard, moodle to be used a course module. 
+- Massive Open Online Course (MOOC) platform: 
+
+    * University Partners public content. For example: https://www.edx.org[EdX] https://www.coursera.org[Coursera].
+    * Public content (Anyone) - e.g. https://www.udemy.com[Udemy] - Esri has content in this platform

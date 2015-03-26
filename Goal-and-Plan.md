@@ -9,7 +9,7 @@ It can be:
  - Self-learning materials
  - Massive Open Online Course (MOOC) 
 
-**Current Focus is on Self-learning materials**
+**Current Focus is on self-learning materials**
 
 # Who will benefit?
 

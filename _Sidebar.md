@@ -1,1 +1,0 @@
-https://github.com/opengeospatial/e-learning/wiki/Goal-and-Plan

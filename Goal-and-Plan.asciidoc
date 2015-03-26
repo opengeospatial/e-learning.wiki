@@ -14,3 +14,5 @@ The content is created in http://asciidoctor.org/docs/asciidoc-syntax-quick-refe
 = How will the content be published
 The content can be exported and publish in different formats, like HTML and PDF, that can be imported in tools lil noodle.
 
+= Where will the content be published
+The contact should be able to easily be published in different platforms: blackboard, moodle as well as platforms like https://www.edx.org[EdX] and https://www.coursera.org[Coursera]

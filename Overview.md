@@ -1,4 +1,4 @@
-# Developing Overview Content for OGC Standards
+## Developing Overview Content for OGC Standards
 Wikipedia has an excellent collaborative development process, including a translation pipeline and a well defined style [2] guideline.
 
 The process can be as follows:

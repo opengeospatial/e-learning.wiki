@@ -2,7 +2,26 @@
 
 Coordinate and provide educational materials that can support adoption of OGC standards and possible professional (skills) assessment.
 
+# Content Type
+- Overview
+   - For Wikipedia
+   - For OCC Pages
+   - For OSGeo-Live and others
+- Demos and Examples
+
+# Delivery Type
+- Written
+- Slides with voice
+- Video
+
+# Purpose Type
+ - Support for lectures
+ - Self-learning
+ - Massive Open Online Course (MOOC) 
+
 # Focus
+
+Current focus is on the developing overview, written content for self-learning. 
 
 It can be:
  - Support material for lectures
@@ -18,7 +37,7 @@ It can be:
 
 # How is the content created
 
-The content is created in [AsciiDoc](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/) or rat format, which is an accepted text document format for OGC standards. It is more robust than rst or md. The changes are easily traceable, just like software code.   
+The content is created in [AsciiDoc](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/) or rst format, which is an accepted text document format for OGC standards. It is more robust than rst or md. The changes are easily traceable, just like software code.   
 
 # How will the content be published
 The content can be exported and publish in different formats, like HTML and PDF, that can be imported in tools lil noodle.

@@ -23,12 +23,6 @@ Coordinate and provide educational materials that can support adoption of OGC st
 
 Current focus is on the developing overview, written content for self-learning. 
 
-It can be:
- - Support material for lectures
- - Self-learning materials
- - Massive Open Online Course (MOOC) 
-
-**Current Focus is on self-learning materials**
 
 ## Who will benefit?
 

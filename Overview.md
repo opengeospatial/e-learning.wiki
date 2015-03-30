@@ -7,8 +7,9 @@ The process can be as follows:
 1. OGC provides Authoritative Review back into Wikipedia
 1. Overview pages are copied in a OGC git repository 
 1. OGC makes this content available in the OGC web page
-1. OSGeo-Live and others copy these pages into their one documentation
+1. OSGeo-Live and others copy the overview pages into their one documentation
 
+Translations are treated the same way.
 
 Links:
 

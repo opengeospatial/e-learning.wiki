@@ -13,9 +13,27 @@ The modules will be selected based on interest of the participant in this initia
 3. Develop Content for each objective
 4. Each content provides explanation of the concept and examples
 
+## Module Types
+Modules can be:
+- Specific per standard (WMS 1.3)
+- Specific per domain/market (SDI)
+
+They are both related.
+
 ## Module Examples
 
-### Module 1 - Spatial Data Infrastructure 
+### Module -  WMS
+Title: OGC Web Map Service
+
+Objectives:
+- Understand what WMS can be used for
+- Understand WMS requests and responses
+- Understand differences between WMS versions
+- Be able to deploy a WMS Server
+- Be able to use a client and consume a WMS Service
+
+
+### Module -  Spatial Data Infrastructure 
 A first module might be focussed on the skills that an SDI software architect or developer needs to have.
 
 Title: Spatial Data infrastructure 
@@ -31,6 +49,6 @@ General Objectives:
 Specific Objectives ...
 
 
-### Module 2 - Smart Cities
+### Module -  Smart Cities
 
-### Module 3 - Environmental 
+### Module -  Environmental 

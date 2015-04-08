@@ -25,9 +25,11 @@ They are both related.
 ### Module -  WMS
 Title: OGC Web Map Service
 
+Audience: Technology integrators, software architects and software developers.
+
 Objectives:
 - Understand what WMS can be used for
-- Understand WMS requests and responses
+- Understand WMS operations
 - Understand differences between WMS versions
 - Be able to deploy a WMS Server
 - Be able to use a client and consume a WMS Service

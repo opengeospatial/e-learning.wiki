@@ -6,7 +6,7 @@ The Goal of the OGC e-Learning program is to coordinate and provide educational 
 
 Current focus is on the developing overview, written content for self-learning. 
 
-# Purpose Type
+## Purpose Type
 Purpose is primarly for the following:
 
  - Self-learning
@@ -39,4 +39,4 @@ The content should be exported and publish in different formats, like HTML and P
 
 ## Resources
 
-Existing OGC standards related training material can be found [here](Resources.md).
+Existing OGC standards related training material can be found [here](Resources).

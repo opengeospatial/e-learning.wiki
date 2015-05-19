@@ -1,27 +1,22 @@
 ## Goal
 
-Coordinate and provide educational materials that can support adoption of OGC standards and possible professional (skills) assessment.
-
-## Content Type
-- Overview
-   - For Wikipedia
-   - For OCC Pages
-   - For OSGeo-Live and others
-- Demos and Examples
-
-## Delivery Type
-- Written
-- Slides with voice
-- Video
-
-# Purpose Type
- - Support for lectures
- - Self-learning
- - Massive Open Online Course (MOOC) 
+The Goal of the OGC e-Learning program is to coordinate and provide educational materials that can support adoption of OGC standards and possible professional (skills) assessment.
 
 ## Focus
 
 Current focus is on the developing overview, written content for self-learning. 
+
+# Purpose Type
+Purpose is primarly for the following:
+
+ - Self-learning
+ - Support for lectures
+ - Massive Open Online Course (MOOC) 
+ - Support other inforamtive and training material, such as:
+   - Wikipedia
+   - OCC Pages
+   - OSGeo-Live and others
+
 
 
 ## Who will benefit?
@@ -31,18 +26,17 @@ Current focus is on the developing overview, written content for self-learning.
 
 ## How is the content created
 
-The content is created in [AsciiDoc](http://asciidoctor.org/docs/asciidoc-syntax-quick-reference/) or rst format, which is an accepted text document format for OGC standards. It is more robust than rst or md. The changes are easily traceable, just like software code.   
+More information about the creation of the content here: Content.md
 
-## How will the content be published
-The content can be exported and publish in different formats, like HTML and PDF, that can be imported in tools lil noodle.
 
-## Where will the content be published
-The contact should be able to easily be published in different platforms: 
+## How and where will the content be published
+
+The content should be exported and publish in different formats, like HTML and PDF.The content should be able to easily be published in different platforms: 
 
 - Software training material distribution. For example [OSGeolive](http://live.osgeo.org/en/standards/standards.html)
 - blackboard, moodle to be used a course module. 
 - Massive Open Online Course (MOOC) platform: 
 
-    * University Partners public content. For example: [EdX](https://www.edx.org) [Coursera](https://www.coursera.org).
-    * Public content (Anyone) - e.g. [Udemy](https://www.udemy.com) - Esri has content in this platform
-    * Discoverable in registries for E-Learning content (e.g. [Jorum](http://www.jorum.ac.uk))
+## Resources
+
+Existing OGC standards related training material can be found [here](Resources.md).

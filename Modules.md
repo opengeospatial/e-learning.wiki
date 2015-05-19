@@ -34,9 +34,11 @@ Objectives:
 - Be able to deploy a WMS Server
 - Be able to use a client and consume a WMS Service
 
+### Module Visualization Standards
+...
 
 ### Module -  Spatial Data Infrastructure 
-A first module might be focussed on the skills that an SDI software architect or developer needs to have.
+This module  focused on the skills that an SDI software architect or developer needs to have.
 
 Title: Spatial Data infrastructure 
 

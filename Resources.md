@@ -1,9 +1,18 @@
 ## Resources
 
-### Overview material
+### Resources developed in github and markdown
+- [FOSS4GAcademy](https://github.com/FOSS4GAcademy). Example of a module [here](https://github.com/FOSS4GAcademy/GST101FOSS4GLabs).
+   - Comments: Great structure of content in MD 
+   - OGC material: OGC nor OCC standards are not mentioned
 
+
+### Overview material
 - [OSGeo Live] (http://live.osgeo.org/en/standards/standards.html)
+   - Comments: Content in rst
+   - OGC material: OGC instructions are great
+
 - [From OGC Training and Luis' developed courses](https://github.com/opengeospatial/ogc_school)
+   - Comments: For developing presentations so it's not a lot of written material
 
 ### Massive Open Online Course (MOOC): 
 

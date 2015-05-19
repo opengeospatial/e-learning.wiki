@@ -4,7 +4,7 @@
 
 The type of content that will be created spans from basic to advance. Each module will also have basic and advanced material. For example:
 
-![Content](/img/modules.png)
+![Content](https://github.com/opengeospatial/e-learning/blob/master/img/modules.png)
 
 - Core Concepts
    - The Geospatial Web (Internet, web services, etc.)

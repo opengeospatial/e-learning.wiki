@@ -12,7 +12,7 @@
    - OGC material: OGC instructions are great
 - [Introduction to OGC and standards](http://learningzone.rspsoc.org.uk/index.php/Learning-Materials/Introduction-to-OGC-Standards/Entry-Quiz)
 
-- [From OGC Training and Luis' developed courses](https://github.com/opengeospatial/ogc_school)
+- [From OGC Training](https://github.com/opengeospatial/ogc_school)
    - Comments: For developing presentations so it's not a lot of written material
 
 ### Massive Open Online Course (MOOC): 

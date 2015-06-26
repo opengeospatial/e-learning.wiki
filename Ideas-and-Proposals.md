@@ -1,1 +1,1 @@
-Folder to capture ideas
+[Use wikipedia as main source](https://github.com/opengeospatial/e-learning/wiki/Use-wikipedia-as-main-source)

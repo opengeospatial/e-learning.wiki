@@ -8,4 +8,4 @@
 
 [Meetings] (https://github.com/opengeospatial/e-learning/wiki/Meetings)
 
-[Proposals] (https://github.com/opengeospatial/e-learning/wiki/..)
+[Proposals] (https://github.com/opengeospatial/e-learning/wiki/Ideas-and-Proposals)

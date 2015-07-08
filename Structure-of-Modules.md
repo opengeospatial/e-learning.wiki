@@ -1,6 +1,3 @@
-## Structure of Modules
-
-### Structure of Modules
 
 A module is composed of other sub models that provide a coherent set of content for the parent module. A module can be basic or advanced. For example, the image shows different levels of modules for an OGC visualization standards super module.
 

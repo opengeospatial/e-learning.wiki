@@ -28,6 +28,14 @@ A module is composed of other sub models that provide a coherent set of content 
                        
 - Other type of grouping standard
 
+### Descriptive parts of a Module
+
+Each module has the following:
+- Overview
+- Audience
+- Learning Objectives
+- Prerequisites
+
 ### Format
 The format to use is rst, which is a little bit more powerful than markdown and in particular allows a document to import other contents and easily create an online documentation website (like [sphinx](http://sphinx-doc.org/contents.html)) 
 

@@ -1,8 +1,8 @@
-## Content Development
+## Structure of Modules
 
-### Content Type
+### Structure of Modules
 
-The type of content that will be created spans from basic to advance. Each module will also have basic and advanced material. For example:
+A module is composed of other sub models that provide a coherent set of content for the parent module. A module can be basic or advanced. For example, the image shows different levels of modules for an OGC visualization standards super module.
 
 ![Content](https://github.com/opengeospatial/e-learning/blob/master/img/modules.png)
 
@@ -32,7 +32,7 @@ The type of content that will be created spans from basic to advance. Each modul
 - Other type of grouping standard
 
 ### Format
-The format to use is rat, which is a little bit more powerful than markdown and in particular allows to a ducmnet to import other contents and easily create an online documentation website (like [sphinx](http://sphinx-doc.org/contents.html)) 
+The format to use is rst, which is a little bit more powerful than markdown and in particular allows a document to import other contents and easily create an online documentation website (like [sphinx](http://sphinx-doc.org/contents.html)) 
 
 #### Use OGC GitHub
 
@@ -40,5 +40,4 @@ Primary source will be [OGC E-Learning github](https://github.com/opengeospatial
 
 1. Collaboratively develop overview pages in OGC GitHub
 1. OGC makes this content available in the OGC web page. Test website is here: http://54.68.173.163/el/
-1. OSGeo-Live and others copy the overview pages into their one documentation
-
+1. Others (e.g. OSGeo live) copy the overview pages into their one documentation

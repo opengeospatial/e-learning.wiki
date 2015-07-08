@@ -1,6 +1,6 @@
 [Goal and Plan](https://github.com/opengeospatial/e-learning/wiki/Goal-and-Plan)
 
-[Content Development](Content)
+[Structure of a Module](Content)
 
 [Modules](https://github.com/opengeospatial/e-learning/wiki/Modules)
 

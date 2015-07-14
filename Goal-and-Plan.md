@@ -1,32 +1,37 @@
 ## Goal
 
-The Goal of the OGC e-Learning program is to coordinate and provide educational materials that can support adoption of OGC standards and possible professional (skills) assessment.
+The Goal of the OGC E-Learning program is to coordinate and provide educational materials that can support adoption of OGC standards and professional (skills) assessment.
+
+## Demo
+
+Demo is available [here](http://cite.opengeospatial.org/pub/cite/files/edu/index.html)
 
 ## Focus
 
 Current focus is on the developing overview, written content for self-learning. 
 
-## Purpose Type
-Purpose is primarly for the following:
+## Purpose
+Current purpose is primarily for the following:
 
  - Self-learning
- - Support for lectures
- - Massive Open Online Course (MOOC) 
  - Support other inforamtive and training material, such as:
    - Wikipedia
    - OCC Pages
    - OSGeo-Live and others
 
+In the near future the following will be supported:
+ - Support for lectures
+ - Massive Open Online Course (MOOC) 
 
 
 ## Who will benefit?
 
 - Professors, teachers, educators, trainers that develop and teach geospatial courses.
-- Organizations that provide Geospatial Software (open and proprietary) and would like to supplement their training material
+- Organizations that provide Geospatial Software (open and proprietary) and would like to supplement their training material.
 
 ## How is the content created
 
-More information about the creation of the content here: Content.md
+The content is structure in modules, using unstructured text. More information [here](Structure-of-Modules).
 
 
 ## How and where will the content be published

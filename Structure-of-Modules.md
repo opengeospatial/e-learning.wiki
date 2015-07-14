@@ -1,5 +1,4 @@
-
-A module is composed of other sub models that provide a coherent set of content for the parent module. A module can be basic or advanced. For example, the image shows different levels of modules for an OGC visualization standards super module.
+The content is structure in Modules. A module is composed of other sub models that provide a coherent set of content for the parent module. A module can be basic or advanced. For example, the image shows different levels of modules for an OGC visualization standards super module.
 
 ![Content](https://github.com/opengeospatial/e-learning/blob/master/img/modules.png)
 
@@ -37,7 +36,7 @@ Each module has the following:
 - Prerequisites
 
 ### Format
-The format to use is rst, which is a little bit more powerful than markdown and in particular allows a document to import other contents and easily create an online documentation website (like [sphinx](http://sphinx-doc.org/contents.html)) 
+The format to use is rst, which is more powerful than markdown and in particular allows a document to import other content and easily create an online documentation website (e.g the [OGC E-Learning Demo](http://cite.opengeospatial.org/pub/cite/files/edu/index.html)) 
 
 #### Use OGC GitHub
 

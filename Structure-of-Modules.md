@@ -43,5 +43,5 @@ The format to use is rst, which is more powerful than markdown and in particular
 Primary source will be [OGC E-Learning github](https://github.com/opengeospatial/e-learning), which is controlled by OGC staff. The process:
 
 1. Collaboratively develop overview pages in OGC GitHub
-1. OGC makes this content available in the OGC web page. Test website is here: http://54.68.173.163/el/
+1. OGC makes this content available in an OGC web page
 1. Others (e.g. OSGeo live) copy the overview pages into their one documentation

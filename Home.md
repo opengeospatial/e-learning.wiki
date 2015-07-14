@@ -1,4 +1,4 @@
-[What is OGC E-Learning ?](What-is-OGC-E-Learning%3F)
+[What is OGC E-Learning?](What-is-OGC-E-Learning%3F)
 
 [Structure of a Module](Structure-of-Modules)
 

@@ -1,1 +1,1 @@
-Welcome to the e-learning wiki!
+Welcome to the OGC E-Learning wiki!

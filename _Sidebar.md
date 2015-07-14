@@ -1,8 +1,10 @@
-[Goal and Plan](https://github.com/opengeospatial/e-learning/wiki/Goal-and-Plan)
+[What is OGC E-Learning](hat-is-OGC-E-Learning%3F)
 
 [Structure of a Module](Structure-of-Modules)
 
 [Modules](https://github.com/opengeospatial/e-learning/wiki/Modules)
+
+[Development Roadmap](Development-Roadmap)
 
 [Resources](Resources)
 

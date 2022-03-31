@@ -36,7 +36,7 @@ Each module has the following:
 - Prerequisites
 
 ### Format
-The format to use is rst, which is more powerful than markdown and in particular allows a document to import other content and easily create an online documentation website (e.g the [OGC E-Learning Demo](http://cite.opengeospatial.org/pub/cite/files/edu/index.html)) 
+The format to use is rst, which is more powerful than markdown and in particular allows a document to import other content and easily create an online documentation website (e.g the [OGC E-Learning Demo](http://opengeospatial.github.io/e-learning/index.html)) 
 
 #### Use OGC GitHub
 

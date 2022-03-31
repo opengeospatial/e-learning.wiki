@@ -6,4 +6,4 @@
 
 [Resources](Resources)
 
-[Get Involved] (https://github.com/opengeospatial/e-learning/wiki/Get-Involved)
+[Get Involved](https://github.com/opengeospatial/e-learning/wiki/Get-Involved)
